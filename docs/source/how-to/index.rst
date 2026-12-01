@@ -362,6 +362,16 @@ How-to Guides
 
             :guide-tag:`PhysX` :guide-tag-newton:`Newton`
 
+      .. container:: guide-entry
+
+         :doc:`Training on neural robot dynamics </source/how-to/neural_robot_dynamics>`
+
+         Record robot trajectories from a task, train a neural dynamics model, and train RL policies on it.
+
+         .. container:: guide-metadata
+
+            :guide-tag-newton:`Newton`
+
    .. container:: guide-group
 
       .. rubric:: Sensors, Cameras, and Rendering
@@ -602,9 +612,9 @@ How-to Guides
 
       .. container:: guide-entry
 
-         :doc:`SuperMimic-style Motion Tracking </source/how-to/train_model_based>`
+         :doc:`SuperMimic-style Motion Tracking </source/experimental-features/model_based>`
 
-         Download reference data and train or play the standalone SuperMimic backend.
+         Download reference data and train or play a G1 policy with RSL-RL SuperMimic.
 
 .. container:: guide-browser-note
 
